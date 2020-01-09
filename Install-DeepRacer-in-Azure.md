@@ -2,7 +2,7 @@
 ## Create a VM
 Create a VM in Azure. I chose the following parameters:
 * Standard NC6 - any N-series will do, increase to ND6 etc. possible.
-* Azure Spot enabled to reduce price - WARNING - if using Spot it is not possible to 
+* Azure Spot enabled to reduce price - WARNING - if using Spot-pricing instances it is not possible to change the size afterwards. Experience shows that NC6 is sufficient.
 * Ubuntu 18.04 Image
 * 1 additional 32GB Data Disk for Docker Images etc.
 
