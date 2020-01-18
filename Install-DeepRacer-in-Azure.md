@@ -191,17 +191,17 @@ This is a summary of the README found at https://github.com/alexschultz/deeprace
 
 Clone the deepracer-for-dummies repo:
 
-    deepadmin@deepracer-vm:~$ git clone https://github.com/alexschultz/deepracer-for-dummies.git
+    deepadmin@deepracer-vm:~$ git clone --single-branch --recurse-submodules https://github.com/larsll/deepracer-for-azure.git
 
 Run the init script:
 
-    deepadmin@deepracer-vm:~$ cd deepracer-for-dummies/ && ./init.sh
+    deepadmin@deepracer-vm:~$ cd deepracer-for-azure/ && ./init.sh
 
 Wait for the system to download the necessary packages and build the required docker images. (It takes a while.)
 
-Once completed it is recommended to start a dummy training - just to download and install the final images (it takes another few GB). The entire setup is controlled by files in ~/deepracer-for-dummies/scripts. To start training on the default model then run
+Once completed it is recommended to start a dummy training - just to download and install the final images (it takes another few GB). The entire setup is controlled by files in ~/deepracer-for-azure/scripts. To start training on the default model then run
 
-    cd ~/deepracer-for-dummies/scripts/training && ./start.sh
+    cd ~/deepracer-for-azure/scripts/training && ./start.sh
 
     deepadmin@deepracer-vm:~$ docker ps
     CONTAINER ID        IMAGE                                    COMMAND                  CREATED              STATUS              PORTS                          NAMES
@@ -216,8 +216,8 @@ To see the car driving - connect to your VM with SSH, doing a local port forward
 
 Shut down the trial run with 
 
-    cd ~/deepracer-for-dummies/scripts/training && ./stop.sh
+    cd ~/deepracer-for-azure/scripts/training && ./stop.sh
 
 ## Race
 
-The entire setup is controlled by files in ~/deepracer-for-dummies/scripts. See the README.md for more details.
+The entire setup is controlled by files in ~/deepracer-for-azure/scripts. See the README.md for more details.
