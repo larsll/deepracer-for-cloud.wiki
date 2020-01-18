@@ -82,7 +82,7 @@ Add necessary repositories:
   
 Install the required packages:
 
-    sudo apt install nvidia-driver-440 nvidia-cuda-toolkit cuda libcudnn7 libcudnn7-dev -o Dpkg::Options::"--force-overwrite"
+    sudo apt install nvidia-driver-440 nvidia-cuda-toolkit cuda libcudnn7 libcudnn7-dev -o Dpkg::Options::="--force-overwrite"
 
 Check that the installation was successful:
 
