@@ -1,4 +1,3 @@
-# Virtual Machine Setup
 ## Create a VM
 Create a VM in Azure. I chose the following parameters:
 * Standard NC6 - any N-series will do, increase to ND6 etc. possible.
