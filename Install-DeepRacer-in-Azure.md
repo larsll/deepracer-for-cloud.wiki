@@ -109,6 +109,16 @@ Check that the installation was successful:
     |  No running processes found                                                 |
     +-----------------------------------------------------------------------------+
 
+## Install Python's AWS client
+
+Install the package:
+
+    sudo apt-get install awscli
+
+Configure it with your Access Key and it's secret found in AWS. Region is `us-east-1`:
+
+    aws configure
+
 ## Docker
 
 Install Docker from sources:
@@ -131,7 +141,7 @@ Install Docker from sources:
     sudo systemctl enable docker
     sudo systemctl restart docker
 
-Configure nvidia-container-runtime by creating `/etc/docker/daemon.json`, adding content:
+Configure nvidia-container-runtime by ensuring that `/etc/docker/daemon.json` contains (earlier versions did not come out of the box, later versions seems to do):
 
     {
         "runtimes": {
@@ -172,16 +182,6 @@ Test to see if Nvidia card is available inside a Docker container:
     |=============================================================================|
     |  No running processes found                                                 |
     +-----------------------------------------------------------------------------+
-
-## Install Python's AWS client
-
-Install the package:
-
-    sudo apt-get install awscli
-
-Configure it with your Access Key and it's secret found in AWS. Region is `us-east-1`:
-
-    aws configure
 
 **Done!**
 
