@@ -141,7 +141,7 @@ Install Docker from sources:
     sudo systemctl enable docker
     sudo systemctl restart docker
 
-Configure nvidia-container-runtime by ensuring that `/etc/docker/daemon.json` contains (earlier versions did not come out of the box, later versions seems to do):
+Configure nvidia-container-runtime by ensuring that `/etc/docker/daemon.json` has nvidia as default runtime:
 
     {
         "runtimes": {
@@ -149,7 +149,8 @@ Configure nvidia-container-runtime by ensuring that `/etc/docker/daemon.json` co
                 "path": "nvidia-container-runtime",
                 "runtimeArgs": []
             }
-        }
+        },
+        "default-runtime": "nvidia"
     }
 
 Install docker-compose:
