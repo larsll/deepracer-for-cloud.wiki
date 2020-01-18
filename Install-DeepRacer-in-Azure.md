@@ -5,6 +5,7 @@ Create a VM in Azure. I chose the following parameters:
 * Azure Spot enabled to reduce price - WARNING - if using Spot-pricing instances it is not possible to change the size afterwards. Experience shows that NC6 is sufficient.
 * Ubuntu 18.04 Image
 * 1 additional 32GB Data Disk for Docker Images etc.
+* A storage account in the same region with a blob-storage bucket.
 
 We assume that the admin user is `deepadmin` and the VM is called `deepracer-vm`.
 
@@ -118,6 +119,10 @@ Install the package:
 Configure it with your Access Key and it's secret found in AWS. Region is `us-east-1`:
 
     aws configure
+
+Also configure the azure Storage Account name and key with 
+
+    aws configure --profile azure
 
 ## Docker
 
