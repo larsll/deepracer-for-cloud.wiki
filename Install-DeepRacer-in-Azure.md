@@ -56,7 +56,7 @@ Make target directory and mount the drive -- see that the drive is mounted.
 
 ### Nvidia drivers
 
-Check that a graphics driver is installed
+Check that a graphics adapter is installed
 
     deepadmin@deepracer-vm:~$ sudo apt install ubuntu-drivers-common
 
