@@ -39,7 +39,7 @@ Add the following line to `/etc/fstab`:
 
 Make target directory and mount the drive -- see that the drive is mounted.
 
-    deepadmin@deepracer-vm:~$ sudo nano /etc/fstab
+    deepadmin@deepracer-vm:~$ sudo mkdir /var/lib/docker
     deepadmin@deepracer-vm:~$ mount /var/lib/docker
     deepadmin@deepracer-vm:~$ df -H
     Filesystem      Size  Used Avail Use% Mounted on
